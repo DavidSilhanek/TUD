@@ -310,10 +310,10 @@ $ARBL EPS -1.649 SIG -37.44  TYP SPL
 $ARBL EPS -2.198 SIG -40.10  TYP SPL
 $ARBL EPS -3.500 SIG -24.06  TYP SPL
 $MEXT 1 TYP EIGE VAL1 1 VAL2 1 VAL3 1 VAL4 1 VAL5 1 VAL6 1
-$#include material_1.dat
+
+!#include material_1.dat
 
 #include material_11.dat
-#include material_111.dat
 #include material_12.dat
 #include material_13.dat
 
@@ -328,7 +328,8 @@ $ARBL EPS -1.920 SIG -59.65  TYP SPL
 $ARBL EPS -2.561 SIG -65.60  TYP SPL
 $ARBL EPS -3.098 SIG -59.82  TYP SPL
 $MEXT 7 TYP EIGE VAL1 1 VAL2 1 VAL3 1 VAL4 1 VAL5 1 VAL6 1
-$#include material_7.dat
+
+!#include material_7.dat
 
 #include material_221.dat
 #include material_222.dat
@@ -474,7 +475,8 @@ let#DStuetze3 16[mm]
 
 !Axis 10 - Abutment wall
 let#QNR 111
-let#MNR 1
+!let#MNR 1
+let#MNR 11
 let#BEZ 'Q111 PE + CIPC w/o effective width'
 let#AB #AB111
 let#DB #DB111
@@ -493,7 +495,8 @@ let#DO #DO112
 
 !Axis 20 - Piers
 let#QNR 113
-let#MNR 1
+!let#MNR 1
+let#MNR 11
 let#BEZ 'Q113 PE + CIPC w/o effective width'
 let#AB #AB113
 let#DB #DB113
@@ -501,7 +504,8 @@ let#DO #DO113
 #include QNR
 
 let#QNR 114
-let#MNR 1
+!let#MNR 1
+let#MNR 11
 let#BEZ 'Q114 PE + CIPC w effective width'
 let#AB #AB114
 let#DB #DB114
@@ -512,7 +516,8 @@ let#DO #DO114
 !*!Label PE 1.2
 !Axis 10 - Abutment wall
 let#QNR 121
-let#MNR 1
+!let#MNR 1
+let#MNR 12
 let#BEZ 'Q121 PE + CIPC w/o effective width'
 let#AB #AB121
 let#DB #DB121
@@ -531,7 +536,8 @@ let#DO #DO122
 
 !Axis 20 - Piers
 let#QNR 123
-let#MNR 1
+!let#MNR 1
+let#MNR 12
 let#BEZ 'Q123 PE + CIPC w/o effective width'
 let#AB #AB123
 let#DB #DB123
@@ -539,7 +545,8 @@ let#DO #DO123
 #include QNR
 
 let#QNR 124
-let#MNR 1
+!let#MNR 1
+let#MNR 12
 let#BEZ 'Q124 PE + CIPC w effective width'
 let#AB #AB124
 let#DB #DB124
@@ -552,7 +559,8 @@ let#DO #DO124
 !*!Label PE 1.3
 !Axis 10 - Abutment wall
 let#QNR 131
-let#MNR 1
+!let#MNR 1
+let#MNR 13
 let#BEZ 'Q131 PE + CIPC w/o effective width'
 let#AB #AB131
 let#DB #DB131
@@ -571,7 +579,8 @@ let#DO #DO132
 
 !Axis 20 - Piers
 let#QNR 133
-let#MNR 1
+!let#MNR 1
+let#MNR 13
 let#BEZ 'Q133 PE + CIPC w/o effective width'
 let#AB #AB133
 let#DB #DB133
@@ -579,7 +588,8 @@ let#DO #DO133
 #include QNR
 
 let#QNR 134
-let#MNR 1
+!let#MNR 1
+let#MNR 13
 let#BEZ 'Q134 PE + CIPC w effective width'
 let#AB #AB134
 let#DB #DB134
@@ -621,7 +631,8 @@ let#DStuetz #DStuetz3
 
 !Axis 20 - Piers
 let#QNR 211
-let#MNR 7
+$let#MNR 7
+let#MNR 221
 let#BEZ 'Q211 PE + CIPC w effective width'
 let#AB #AB211
 let#DB #DB211
@@ -631,7 +642,8 @@ let#DO #DO211
 
 
 let#QNR 212
-let#MNR 7
+$let#MNR 7
+let#MNR 221
 let#BEZ 'Q212 PE + CIPC w/o effective width'
 let#AB #AB212
 let#DB #DB212
@@ -650,7 +662,8 @@ let#DO #DO213
 
 !Axis 30
 let#QNR 214
-let#MNR 7
+$let#MNR 7
+let#MNR 221
 let#BEZ 'Q214 PE + CIPC w/o effective width'
 let#AB #AB214
 let#DB #DB214
@@ -661,7 +674,8 @@ let#DO #DO214
 !*!Label PE 2.2
 !Axis 20 - Piers
 let#QNR 221
-let#MNR 7
+$let#MNR 7
+let#MNR 222
 let#BEZ 'Q221 PE + CIPC w effective width'
 let#AB #AB221
 let#DB #DB221
@@ -671,7 +685,8 @@ let#DO #DO221
 
 
 let#QNR 222
-let#MNR 7
+$let#MNR 7
+let#MNR 222
 let#BEZ 'Q222 PE + CIPC w/o effective width'
 let#AB #AB222
 let#DB #DB222
@@ -690,7 +705,8 @@ let#DO #DO223
 
 !Axis 30
 let#QNR 224
-let#MNR 7
+$let#MNR 7
+let#MNR 222
 let#BEZ 'Q224 PE + CIPC w/o effective width'
 let#AB #AB224
 let#DB #DB224
@@ -700,7 +716,8 @@ let#DO #DO224
 !*!Label PE 2.3
 !Axis 20 - Piers
 let#QNR 231
-let#MNR 7
+$let#MNR 7
+let#MNR 223
 let#BEZ 'Q231 PE + CIPC w effective width'
 let#AB #AB231
 let#DB #DB231
@@ -710,7 +727,8 @@ let#DO #DO231
 
 
 let#QNR 232
-let#MNR 7
+$let#MNR 7
+let#MNR 223
 let#BEZ 'Q232 PE + CIPC w/o effective width'
 let#AB #AB232
 let#DB #DB232
@@ -729,7 +747,8 @@ let#DO #DO233
 
 !Axis 30
 let#QNR 234
-let#MNR 7
+$let#MNR 7
+let#MNR 223
 let#BEZ 'Q234 PE + CIPC w/o effective width'
 let#AB #AB234
 let#DB #DB234
@@ -2008,37 +2027,43 @@ LET#p #m_fz*9.81/4/(#b*#b)
 
 !*!Label LS 2
 LF 202 TYP None BEZ "Belastungsfahrt LS 2"
+
 LET#xm          26.25[m]
+
 #include Belastungsfahrzeug
 
 !*!Label LS 3
 LF 203 TYP None BEZ "Belastungsfahrt LS 3"
+
 LET#xm          22.5[m]
+
 #include Belastungsfahrzeug
 
 !*!Label LS 4
 LF 204 TYP None BEZ "Belastungsfahrt LS 4"
+
 LET#xm          18.75[m]
+
 #include Belastungsfahrzeug
 
 !*!Label LS 5
 LF 205 TYP None BEZ "Belastungsfahrt LS 5"
+
 LET#xm          7.5[m]
+
 #include Belastungsfahrzeug
 
 ENDE
 
 ! the Vehicle crossing in the reference stage
 +PROG SOFILOAD urs:19
-KOPF LC 300+ Vehicle - lighter - crossing - Influence lines
+KOPF LC 300+ Vehicle - crossing - Influence lines
 STEU WARN 909
 
 LET#l          #l_ach
 LET#spur       #spur
 LET#b          #b_rad
-LET#p (#m_fz-0.8)*9.81/(4*(#b*#b))
-
-LET#step 0.5 ! vehicle step in meters
+LET#p #m_fz*9.81/(4*(#b*#b))
 
 LOOP#i 60
     LET#xm  0+#l/2+#b/2+0.5*#i
@@ -2048,7 +2073,6 @@ LOOP#i 60
 ENDLOOP
 
 ENDE
-
 
 +PROG SOFILOAD urs:20
 KOPF LC 400+ Temperature loads
@@ -2094,133 +2118,98 @@ ENDE
 
 !+!Chapter 04 Construction Process
 +PROG CSM urs:12
-KOPF Construction Process
-STEU OPT  EG        WERT                                     AUTO
-STEU OPT  KRIE      WERT                                     RKRI
-STEU OPT  RELZ      WERT                                     AUTO
-STEU OPT  krag      WERT                                     12
-$STEU OPT  krag      WERT 2
-STEU ASE  text      'if xxx_ba_csm<20 ; steu krag 0 ; endif'
-STEU OPT  SPEI      WERT                                      1
-STEU OPT  GPCS      WERT                                      0
-STEU OPT  EMOD      WERT                                      0
-STEU OPT  GUSS      WERT                                      1
-UEBE 50
+KOPF Construction Process !
+STEU OPT  EG        WERT AUTO
+STEU OPT  KRIE      WERT RKRI
+STEU OPT  RELZ      WERT AUTO
+STEU OPT  krag      WERT 12
+STEU ASE  text 'if xxx_ba_csm<20 ; steu krag 0 ; endif'
+STEU OPT  SPEI      WERT 1
+STEU OPT  GPCS      WERT 0
+STEU OPT  EMOD      WERT 0
+STEU OPT  GUSS      WERT 1
+UEBE 60
 
-$UEBE 50
-$GRP0 11
-$GRP0 12
-$GRP0 13
-$GRP0 21
-$GRP0 22
-$GRP0 23
-
-STEU WARN   197
-STEU WARN   116
-STEU WARN   132
-STEU WARN 12149
+STEU WARN 197
+STEU WARN 116
+STEU WARN 132
 STEU WARN 70121
 
 !Constrction phases
-BA 10 TYP  G_1 BEZ 'Dead load prefabrication plant'
+BA 10 TYP G_1 BEZ 'Dead load prefabrication plant'
 
-BA 11 TYP  P_0 BEZ 'Prestressing with immediate bond, except PE 1.1'
-BA 12 TYP  P_1 BEZ 'Prestressing with subsequent bond PE 2.1.'
-BA 13 TYP  P_1 BEZ 'Partial prestressing with subsequent bond PE 1.1 part 1'   FAKP  0.5145                                                                                                   ! 0.337/0.655 Spannfaktoren nach Schlupf
+BA 11 TYP P_0 BEZ 'Prestressing with immediate bond, except PE 1.1'
+BA 12 TYP P_1 BEZ 'Prestressing with subsequent bond PE 2.1.'
+BA 13 TYP P_1 BEZ 'Partial prestressing with subsequent bond PE 1.1 part 1' FAKP    0.5145   ! 0.337/0.655 Spannfaktoren nach Schlupf
 !BA 14 grouting PE 2.1
-BA 15 TYP  G_1 BEZ 'Dead load PE 1.1. part 1'
-BA 16 TYP  P_1 BEZ 'Partial prestressing with subsequent bond PE 1.1 part 2' FAKP  0.4726                                                                                                   ! 0,276/0,584 Spannfaktoren nach Schlupf
-BA 17 TYP  P_0 BEZ 'Prestressing with immediate bond PE 1.1''
+BA 15 TYP G_1 BEZ 'Dead load PE 1.1. part 1'
+BA 16 TYP P_1 BEZ 'Partial prestressing with subsequent bond PE 1.1 part 2' FAKP    0.4726   ! 0,276/0,584 Spannfaktoren nach Schlupf
+BA 17 TYP P_0 BEZ 'Prestressing with immediate bond PE 1.1''
 
-BA 20 TYP  P_1 BEZ 'Full prestressing with subsequent bond PE 1.1 part 1' IBA1 13  FAKP  1
-BA 21 TYP  P_1 BEZ 'Full prestressing with subsequent bond PE 1.1 part 2' IBA1 16  FAKP  1
+BA 20 TYP P_1 BEZ 'Full prestressing with subsequent bond PE 1.1 part 1' IBA1   13    FAKP  1
+BA 21 TYP P_1 BEZ 'Full prestressing with subsequent bond PE 1.1 part 2' IBA1   16    FAKP  1
 !BA 22 grouting PE 1.1.
-BA 25 TYP  C_1 BEZ 'Creep in prefabrication plant'  T 90 RH 70 TEMP 10 NKRI 5
+BA 25 TYP C_1 BEZ 'Creep in prefabrication plant' T 90 RH 70 TEMP 10 NKRI 5
 
-BA 41 TYP  B   BEZ 'Relocating elastomeric bearings'
-
-
-$BA 42 TYP C_1 BEZ 'Creep after assembling PEs' T 66 RH 70 TEMP 10 NKRI 3
-
-!steps for joining the rest of the structure
-! step 43 - krag 0 placeholder
-BA 42 krag 0   TYP G_1 BEZ  'x h.s. - Adding the supports - columns, wall'
-! step 43 - krag 1 placeholder
-BA 43 krag 1   TYP G_1 BEZ  '2023-11-27 ... Assembly of all PEx h.s. - Adding the supports - cips above walls'
-$BA 44 TYP G_1   BEZ ' - Adding the supports'
-
-!creep in period 2023-11-27 -- 2024-02-01  ... 66 days
-BA 44 TYP  C_1 BEZ '2023-11-27 -- 2024-02-01 ... Creep after assembling PEs'   T  66   RH   70 TEMP 10 NKRI 3
-
-! dead load from the in-sutu concrete
-BA 45 TYP  G_1 BEZ '2024-02-01  ... G_1 Concreting cast-in-place concrete slab'
-! creep after adding the in situ concrete -21 days
-BA 47 TYP  C_1 BEZ '2024-02-01 -- 2024-02-22 ... Creep after adding the concrete layer' T 21  RH   70 TEMP 10 NKRI 1
-BA 50 TYP  B   BEZ '2024-02-22 Hardening CIPC'
+BA 41 TYP B   BEZ 'Relocating elastomeric bearings'
+!!creep in period 2023-11-27 -- 2024-02-01  ... 66 days
+BA 42 TYP C_1 BEZ '2023-11-27 -- 2024-02-01 ... Creep after assembling PEs' T 66 RH 70 TEMP 10 NKRI 2
 
 
-$BA 49 krag 1 TYP G_1   BEZ 'Adding the supports'
-$BA 50 TYP B   BEZ 'Hardening CIPC'
+BA 45 TYP G_1 BEZ '2024-02-01  ... G_1 Concreting cast-in-place concrete slab'
 
+!! creep after adding the in situ concrete -21 days
+BA 47 TYP  C_1 BEZ '2024-02-01 -- 2024-02-22 ... Creep after adding the concrete layer' T 21  RH   70 TEMP 10 NKRI 3
+BA 50 TYP B   BEZ '2024-02-22 Hardening CIPC'
 
-$BA 60 TYP G_1 BEZ 'Relocation final support'
-$BA 65 TYP C_1 BEZ 'Creep after construction' T 90 RH 70 TEMP 10 NKRI 5
-BA 64 TYP  G   BEZ '2024-02-22 Scaffolding removal'
-! creep before the additional load (vehicle, rails etc...) - 25 days
-BA 65 TYP  C_1 BEZ 'Creep after construction'                                                             T    25                                                                                 RH   70 TEMP 10 NKRI 5
+BA 60 TYP G_1 BEZ '2024-02-22 Relocation final support'
 
+!! creep before the additional load (vehicle, rails etc...) - 25 days
+BA 65 TYP C_1 BEZ 'Creep after construction' T 25 RH 70 TEMP 10 NKRI 5
 
-BA 70 TYP  G_2 BEZ '2024-03-18 ... Instalation of tracks for the loaad vehicle ... Additional dead load'; LF   2,3
-! creep before the the load test - 2025-05-06 - 414 days
+BA 70 TYP G_2 BEZ '2024-03-18 ... Additional dead load'; LF  2,3
+
+!! creep before the the load test - 2025-05-06 - 414 days
 BA 75 TYP C_2 BEZ '2024-03-18 -- 2025-05-06 ... Creep until start of load test' T 414 RH 70 TEMP 10 NKRI 10
 
 !Group table
-$PRECASTED ELEMENTS
-$GRUP 10 IBA1 15  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    15 PHIF 0
-$GRUP 11 IBA1 10  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    10 PHIF 0
-$GRUP 12 IBA1 10  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    10 PHIF 0
-$GRUP 13 IBA1 10  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    10 PHIF 0
-$GRUP 21 IBA1 10  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    10 PHIF 0
-$GRUP 22 IBA1 10  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    10 PHIF 0
-GRUP 10 IBA1 15  WBIS   -   GFIX 99999 BETT 10 ORTG  45 T0 3 FAK1 1 IBAG      15 PHIF 0
-GRUP 11 IBA1 10  WBIS   -   GFIX 99999 BETT 10 ORTG  45 T0 3 FAK1 1 IBAG      10 PHIF 0
-GRUP 12 IBA1 10  WBIS   -   GFIX 99999 BETT 10 ORTG  45 T0 3 FAK1 1 IBAG      10 PHIF 0
-GRUP 13 IBA1 10  WBIS   -   GFIX 99999 BETT 10 ORTG  45 T0 3 FAK1 1 IBAG      10 PHIF 0
-GRUP 21 IBA1 10  WBIS   -   GFIX 99999 BETT 10 ORTG  45 T0 3 FAK1 1 IBAG      10 PHIF 0
-GRUP 22 IBA1 10  WBIS   -   GFIX 99999 BETT 10 ORTG  45 T0 3 FAK1 1 IBAG      10 PHIF 0
-GRUP 23 IBA1 10  WBIS   -   GFIX 99999 BETT 10 ORTG  45 T0 3 FAK1 1 IBAG      10 PHIF 0                       $GRUP 23 IBA1 10  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    10 PHIF 0
 
+GRUP 10 IBA1 15  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    15 PHIF 0
+GRUP 11 IBA1 10  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    10 PHIF 0
 
-$ CONCRETE el. ABOVE THE COLUMNS
-$GRUP 41 IBA1 50  WBIS  -    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG    50 PHIF 0
-$GRUP 42 IBA1 50  WBIS  -    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG    50 PHIF 0
-$GRUP 43 IBA1 50  WBIS  -    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG    50 PHIF 0
-GRUP 41 IBA1 43  WBIS   -   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG      43 PHIF 0
-GRUP 42 IBA1 43  WBIS   -   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG      43 PHIF 0
-GRUP 43 IBA1 43  WBIS   -   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG      43 PHIF 0
+GRUP 12 IBA1 10  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    10 PHIF 0
+GRUP 13 IBA1 10  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    10 PHIF 0
+GRUP 21 IBA1 10  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    10 PHIF 0
+GRUP 22 IBA1 10  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    10 PHIF 0
+GRUP 23 IBA1 10  WBIS  -    GFIX 99999 BETT 10 ORTG 45 T0 3 FAK1 1 IBAG    10 PHIF 0
 
+!$ CONCRETE el. ABOVE THE COLUMNS
+GRUP 41 IBA1 50  WBIS  -    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG    50 PHIF 0
+GRUP 42 IBA1 50  WBIS  -    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG    50 PHIF 0
+GRUP 43 IBA1 50  WBIS  -    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG    50 PHIF 0
 
-!CIPS Plate
-GRUP 45 IBA1 50  WBIS   -   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG   99999 PHIF 0 QEMX 0.001 QUEA 0.001
+!!CIPS Plate
+!GRUP 45 IBA1 50  WBIS   -   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG   99999 PHIF 0 QEMX 0.001 QUEA 0.001
+GRUP 45 IBA1 50  WBIS  -    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG 99999 PHIF 0 QEMX 0.001 QUEA 0.001
 
-!Support in the prefabrication plant
-GRUP 90 IBA1 10  WBIS  40   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG   99999 PHIF 0                       !Support in the prefabrication plant
-GRUP 91 IBA1 10  WBIS  14   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG   99999 PHIF 0                       !Support of PE 1.1 in prestressing bed
+!!Support in the prefabrication plant
+!GRUP 90 IBA1 10  WBIS  40   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG   99999 PHIF 0                       !Support in the prefabrication plant
+!GRUP 91 IBA1 10  WBIS  14   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG   99999 PHIF 0                       !Support of PE 1.1 in prestressing bed
+GRUP 90 IBA1 10  WBIS 40    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG 99999 PHIF 0   !Support in the prefabrication plant
 
-!SCAFFOLDING
-$GRUP 95 IBA1 41  WBIS 50    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG 99999 PHIF 0   !Temporary support
-GRUP 95 IBA1 41  WBIS  50   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG   99999 PHIF 0                       !Temporary support
+GRUP 91 IBA1 10  WBIS 14    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG 99999 PHIF 0   !Support of PE 1.1 in prestressing bed
 
-!wall A10
-GRUP 97 IBA1 42  WBIS   -   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG      42 PHIF 0                       !Support axis 10
-!columns A20
-GRUP 98 IBA1 42  WBIS   -   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG      42 PHIF 0                       !Support axis 20
-$GRUP 98 IBA1 42  WBIS  -    GFIX 99999 BETT 42 ORTG  - T0 7 FAK1 1 IBAG 42 PHIF 0   !Support axis 20
-!support A30
-GRUP 96 IBA1 41  WBIS   -   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG   99999 PHIF 0                       !elastomeric bearing axis 30
-$GRUP 96 IBA1 41  WBIS  -    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG 99999 PHIF 0   !elastomeric bearing axis 30
-$GRUP 97 IBA1 50  WBIS  -    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG 50 PHIF 0   !Support axis 10
-$GRUP 98 IBA1 50  WBIS  -    GFIX 99999 BETT 50 ORTG  - T0 7 FAK1 1 IBAG 50 PHIF 0   !Support axis 20
+!!SCAFFOLDING
+!GRUP 95 IBA1 41  WBIS  50   GFIX 99999 BETT 10 ORTG   - T0 7 FAK1 1 IBAG   99999 PHIF 0                       !Temporary support
+GRUP 95 IBA1 41  WBIS 50    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG 99999 PHIF 0   !Temporary support
+
+!!support A30
+GRUP 96 IBA1 41  WBIS  -    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG 99999 PHIF 0   !elastomeric bearing axis 30
+
+!!wall A10
+GRUP 97 IBA1 60  WBIS  -    GFIX 99999 BETT 10 ORTG  - T0 7 FAK1 1 IBAG 60 PHIF 0   !Support axis 10
+!!columns A20
+GRUP 98 IBA1 60  WBIS  -    GFIX 99999 BETT 60 ORTG  - T0 7 FAK1 1 IBAG 60 PHIF 0   !Support axis 20
 
 ENDE
 

@@ -77,6 +77,9 @@ def main(args):
                     
         # if no errors were found, print a success message and exit
         print("QMC calculation completed successfully.")
+        # delete the log-file - it is not necessarry if there was no errror in the calculation 
+        if os.path.exists(LOGFILE):
+            os.remove(LOGFILE)
         sys.exit(0)
 
 if __name__ == "__main__":

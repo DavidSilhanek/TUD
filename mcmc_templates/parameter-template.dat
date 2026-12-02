@@ -1,10 +1,29 @@
 ! concrete parameters
-STO#E_FT1 __E_FT1__placeholder__       !E_FT1 - Youngs Modulus PE 1.x
-STO#E_FT2 __E_FT2__placeholder__       !E_FT2 - Youngs Modulus PE 2.x
+STO#E_FT1 __E_FT1__placeholder__       !E_FT1 - Youngs Modulus Walls
+STO#E_FT2 __E_FT2__placeholder__       !E_FT2 - Youngs Modulus Piers
+
+$ new reparametrization
+STO#E_FT11 __E_FT11__placeholder__       !E_FT1 - Youngs Modulus PE 1.1
+STO#E_FT12 __E_FT12__placeholder__       !E_FT1 - Youngs Modulus PE 1.2
+STO#E_FT13 __E_FT13__placeholder__       !E_FT1 - Youngs Modulus PE 1.3
+
+STO#E_FT221 __E_FT221__placeholder__       !E_FT2 - Youngs Modulus PE 2.1
+STO#E_FT222 __E_FT222__placeholder__       !E_FT2 - Youngs Modulus PE 2.2
+STO#E_FT223 __E_FT223__placeholder__       !E_FT2 - Youngs Modulus PE 2.3
+$ creep parameters
+STO#bc0_PE1x __bc0_PE1x__placeholder__       !creep exponent for PE1x
+STO#bc1_PE1x __bc1_PE1x__placeholder__      !creep scaler for PE1x
+STO#bc2_PE1x __bc2_PE1x__placeholder__      !creep beta_h scaler for PE1x
+STO#bc0_PE2x __bc0_PE2x__placeholder__       !creep exponent for PE2x
+STO#bc1_PE2x __bc1_PE2x__placeholder__      !creep scaler for PE2x
+STO#bc2_PE2x __bc2_PE2x__placeholder__      !creep beta_h scaler for PE2x 
+
+$ ...
 STO#E_a10 __E_a10__placeholder__       !E_a10 - Youngs Modulus abutment wall
 STO#E_a20 __E_a20__placeholder__       !E_a20 - Youngs Modulus piers axis 2
 STO#E_CIPC __E_CIPC__placeholder__      !E_CIPC - Youngs Modulus CIPC plate
 STO#E_CIPC_a20 __E_CIPC_a20__placeholder__  !E_CIPC_a20 - Youngs Modulus CIPC node axis 20
+
 ! spring stiffnesses
 STO#kz10 __kz10__placeholder__        !kz10 - vertical spring stiffness at axis 10 (abutment wall base)
 STO#kh10 __kh10__placeholder__        !kh10 - horizontal (longitudinal) spring stiffness at axis 10
